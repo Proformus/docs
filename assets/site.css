@@ -1,0 +1,77 @@
+/* Proformus Docs // shared styles
+   Type: DIN (Barlow stand-in), Century Schoolbook (Georgia stand-in).
+   Swap in licensed webfonts with @font-face when they are available. */
+:root{
+  --ink:#231f20; --paper:#ffffff; --warm:#f5f5f0; --blue:#0092d1; --blue-deep:#0072a8;
+  --gold:#fcb81f; --red:#e3002b; --yellow:#fad980; --rule:#e2dfd6; --muted:#5e5b55;
+  --din:"DIN 2014","DIN Next LT Pro","DIN Pro","FF DIN","DIN",Bahnschrift,Barlow,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Century Schoolbook","New Century Schoolbook","Century Schoolbook L","TeX Gyre Schola",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-deep)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:2px solid var(--ink)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:40px;height:40px}
+.brand span{font-family:var(--din);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+
+.kicker{font-family:var(--din);font-weight:700;font-size:15px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-deep);margin:0}
+h1{font-family:var(--din);font-weight:700;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.01em;color:var(--blue);margin:12px 0 0}
+h2{font-family:var(--din);font-weight:700;font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0}
+.deck{font-size:clamp(20px,2.6vw,26px);line-height:1.35;margin:20px 0 0;max-width:34em}
+.hl{font-style:italic;font-weight:700;background:linear-gradient(var(--yellow),var(--yellow)) no-repeat 0 100%/100% 1.15em;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .12em}
+.lede{max-width:40em;margin:20px 0 0}
+.meta{font-family:var(--din);font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:24px 0 0}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:10px 20px;background:var(--ink);color:#fff;font-family:var(--din);font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink)}
+.btn:hover{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+
+.hero{padding:56px 0 48px}
+
+/* contents strip */
+.toc{border-top:2px solid var(--ink);padding:16px 0 0;margin:0;display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;font-family:var(--din);font-weight:500;font-size:16px}
+.toc a{text-decoration:none;color:var(--ink);display:inline-block;padding:6px 0}
+.toc a:hover{color:var(--blue-deep)}
+.toc b{color:var(--blue-deep);font-weight:700;margin-right:6px}
+
+/* document pages */
+.pages{background:var(--warm);padding:32px 0 64px;margin-top:40px}
+.page{margin:0 0 24px;scroll-margin-top:88px}
+.page img{width:100%;background:#fff;border:1px solid var(--rule)}
+.page figcaption{font-family:var(--din);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 2px 0;text-align:right}
+
+/* library index */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:32px;padding:0 0 72px;margin:0;list-style:none}
+.card a{display:block;text-decoration:none;color:var(--ink)}
+.card img{border:1px solid var(--rule);width:100%}
+.card h2{margin-top:16px;color:var(--blue)}
+.card a:hover h2{color:var(--blue-deep)}
+.card p{margin:8px 0 0}
+.card .meta{margin-top:10px;font-size:13px}
+
+footer{border-top:4px solid var(--ink)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:48px;font-size:15px;color:var(--muted)}
+footer a{font-family:var(--din);font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  .hero{padding:36px 0 32px}
+  .brand span{font-size:13px}
+  .bar .btn{padding:8px 12px;font-size:13px}
+  .pages{padding-top:16px}
+  .pages .wrap{padding:0 8px}
+  .page{margin-bottom:12px}
+}
