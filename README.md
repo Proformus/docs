@@ -37,8 +37,8 @@ To replace a document with a new version, overwrite the PDF and the page images.
 
 - GitHub Pages serves the `main` branch from the root folder.
 - `.nojekyll` tells Pages to serve the files as they are.
-- All links inside the site are relative, so it works at `proformus.github.io/docs/` and at a custom domain.
-- For a custom domain, add a `CNAME` file containing the domain (for example `docs.proformus.com`) and point a DNS CNAME record for that name at `proformus.github.io`. Then update the `og:url` and `og:image` addresses in each page.
+- The site is served at `docs.proformus.com` (set in the `CNAME` file). All links inside the site are relative.
+- DNS: a CNAME record for `docs` at the domain registrar points to `proformus.github.io`.
 
 ## Fonts
 
