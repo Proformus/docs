@@ -22,6 +22,9 @@ parking-study/
 | Folder | Title | Published |
 | --- | --- | --- |
 | `parking-study/` | Required Parking in Indianapolis | December 2026 |
+| `transit-and-trails/` | Transit and Trails Pay Off When Land Use Lets Them | November 2026 |
+| `housing-study/` | Indy Metro Housing Study | October 2026 |
+| `transit-greenway-land-use/` | Indy Transit & Greenway Land Use Brief | October 2026 |
 
 ## Adding a document
 
