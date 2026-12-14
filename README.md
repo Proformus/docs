@@ -25,6 +25,7 @@ parking-study/
 | `transit-and-trails/` | Presentation // Central Indiana Cycling | November 22, 2026 |
 | `housing-study/` | Indy Metro Housing Study | October 2026 |
 | `transit-greenway-land-use/` | Indy Transit & Greenway Land Use Brief | October 2026 |
+| `thinking-big/` | Thinking Big by Thinking Small | 2025 |
 
 ## Adding a document
 
