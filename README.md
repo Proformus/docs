@@ -8,6 +8,7 @@ Each document gets its own folder with a reader page, so links open under a Prof
 
 ```
 index.html                 Library page listing every document
+library.json               The same list for other pages to read, newest addition first
 assets/                    Shared styles, logo, favicon
 parking-study/
   index.html               Reader page: summary, contents, every page as an image
@@ -34,6 +35,7 @@ parking-study/
 3. Render the pages: `pdftoppm -jpeg -jpegopt quality=82,progressive=y -scale-to-x 1600 -scale-to-y -1 file.pdf pages/p`
 4. Copy `parking-study/index.html`, then change the title, summary, contents links and page count.
 5. Add a card for it in the root `index.html` and a row in the table above.
+6. Add it as the first entry in `library.json`, with today's date as `added`. The ThinkLab panel on the proformus.com home page reads this file each time it opens and shows the documents in this order, so a document missing from it will not appear there.
 
 To replace a document with a new version, overwrite the PDF and the page images. The links stay the same.
 

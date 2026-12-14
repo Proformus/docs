@@ -1,0 +1,81 @@
+{
+  "about": "The Proformus Docs library, newest addition first. The ThinkLab panel on proformus.com reads this file.",
+  "library": "https://docs.proformus.com/",
+  "documents": [
+    {
+      "slug": "thinking-big",
+      "title": "Thinking Big by Thinking Small",
+      "deck": "A granular “what-if” approach to rethink megaprojects in Chicago (...and elsewhere).",
+      "series": "ThinkLab",
+      "published": "2025",
+      "length": "42 pages",
+      "added": "2026-12-14",
+      "url": "https://docs.proformus.com/thinking-big/",
+      "thumb": "https://docs.proformus.com/thinking-big/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 618,
+      "cover": "https://docs.proformus.com/thinking-big/cover.jpg",
+      "pdf": "https://docs.proformus.com/thinking-big/thinking-big-by-thinking-small.pdf"
+    },
+    {
+      "slug": "parking-study",
+      "title": "Required Parking in Indianapolis",
+      "deck": "The case for ending parking minimums in the Circle City.",
+      "series": "ThinkLab",
+      "published": "December 2026",
+      "length": "57 pages",
+      "added": "2026-12-09",
+      "url": "https://docs.proformus.com/parking-study/",
+      "thumb": "https://docs.proformus.com/parking-study/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 618,
+      "cover": "https://docs.proformus.com/parking-study/cover.jpg",
+      "pdf": "https://docs.proformus.com/parking-study/required-parking-in-indianapolis.pdf"
+    },
+    {
+      "slug": "transit-and-trails",
+      "title": "Presentation // Central Indiana Cycling",
+      "deck": "Transit and trails pay off when land use lets them.",
+      "series": "ThinkLab",
+      "published": "November 22, 2026",
+      "length": "55 slides",
+      "added": "2026-12-09",
+      "url": "https://docs.proformus.com/transit-and-trails/",
+      "thumb": "https://docs.proformus.com/transit-and-trails/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 450,
+      "cover": "https://docs.proformus.com/transit-and-trails/cover.jpg",
+      "pdf": "https://docs.proformus.com/transit-and-trails/transit-and-trails.pdf"
+    },
+    {
+      "slug": "housing-study",
+      "title": "Indy Metro Housing Study",
+      "deck": "Where demand is heading, where homes are going, and what it takes to build 140,000+ homes in the right places by 2035.",
+      "series": "ThinkLab",
+      "published": "October 2026",
+      "length": "99 pages",
+      "added": "2026-12-09",
+      "url": "https://docs.proformus.com/housing-study/",
+      "thumb": "https://docs.proformus.com/housing-study/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 450,
+      "cover": "https://docs.proformus.com/housing-study/cover.jpg",
+      "pdf": "https://docs.proformus.com/housing-study/indy-metro-housing-study.pdf"
+    },
+    {
+      "slug": "transit-greenway-land-use",
+      "title": "Indy Transit & Greenway Land Use Brief",
+      "deck": "Every parcel within a quarter mile of the city’s rapid transit, greenways and bike lanes: what it holds, what zoning lets it hold, and six stations up close.",
+      "series": "ThinkLab",
+      "published": "October 2026",
+      "length": "41 pages",
+      "added": "2026-12-09",
+      "url": "https://docs.proformus.com/transit-greenway-land-use/",
+      "thumb": "https://docs.proformus.com/transit-greenway-land-use/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 450,
+      "cover": "https://docs.proformus.com/transit-greenway-land-use/cover.jpg",
+      "pdf": "https://docs.proformus.com/transit-greenway-land-use/indy-transit-greenway-land-use-brief.pdf"
+    }
+  ]
+}
