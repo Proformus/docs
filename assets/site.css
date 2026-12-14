@@ -75,3 +75,44 @@ footer a{font-family:var(--din);font-weight:700;letter-spacing:.14em;text-transf
   .pages .wrap{padding:0 8px}
   .page{margin-bottom:12px}
 }
+
+/* articles: a piece written for the web, read on its own page, with its figures */
+.story{padding:40px 0 72px}
+.story h2{margin:56px 0 14px;max-width:24em;scroll-margin-top:88px}
+.story .wrap>h2:first-child{margin-top:0}
+.story p,.story ul,.story ol{max-width:40em;margin:0 0 1.05em}
+.story ul,.story ol{padding-left:1.3em}
+.story li{margin:0 0 .45em}
+.story b{font-family:var(--din);font-weight:700}
+.story em{font-style:italic}
+.fig{margin:36px 0 44px;max-width:940px;scroll-margin-top:88px}
+.fig img{width:100%;border:1px solid var(--rule)}
+.fig figcaption{font-family:var(--din);font-weight:500;font-size:15px;line-height:1.4;color:var(--muted);padding:10px 0 0;max-width:46em}
+.fig figcaption a{font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;margin-left:6px}
+.sources{border-top:2px solid var(--ink);margin-top:64px;padding-top:24px;font-size:15px;line-height:1.5}
+.story .sources h2{font-size:22px;margin:0 0 12px}
+.story .sources ul{max-width:54em;padding-left:1.2em}
+.sources li{overflow-wrap:anywhere}
+
+/* an article printed, or saved as its PDF */
+@media print{
+  body{font-size:11pt;line-height:1.5}
+  .bar,.actions,nav,footer{display:none}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:0 0 14pt;border-bottom:2pt solid var(--ink)}
+  .hero h1{font-size:46pt}
+  .hero .deck{font-size:17pt;margin-top:10pt}
+  .hero .lede{margin-top:10pt}
+  .hero .meta{font-size:9pt;margin-top:14pt}
+  .story{padding:18pt 0 0}
+  .story h2{font-size:19pt;margin:22pt 0 8pt;break-after:avoid}
+  .story p,.story ul,.story ol{max-width:none;orphans:3;widows:3}
+  .story a{color:inherit;text-decoration:none}
+  .fig{break-inside:avoid;max-width:none;margin:10pt 0 14pt}
+  .fig img{width:auto;max-width:100%;max-height:5.9in;margin:0 auto;border:0}
+  #dpi-method img{max-height:4.7in}
+  .fig figcaption{font-size:9pt;text-align:center;max-width:none}
+  .fig figcaption a{display:none}
+  .sources{margin-top:26pt;font-size:8.5pt}
+  .sources a{overflow-wrap:anywhere}
+}
