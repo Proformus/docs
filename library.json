@@ -3,6 +3,21 @@
   "library": "https://docs.proformus.com/",
   "documents": [
     {
+      "slug": "find-indys-donut",
+      "title": "Find Indy’s Donut",
+      "deck": "Re-legalizing the streetcar city: we scored all 337,873 parcels in Marion County to map where Indianapolis can grow next.",
+      "series": "ThinkLab",
+      "published": "December 2026",
+      "length": "10 pages",
+      "added": "2026-12-14",
+      "url": "https://docs.proformus.com/find-indys-donut/",
+      "thumb": "https://docs.proformus.com/find-indys-donut/thumb.jpg",
+      "thumbWidth": 800,
+      "thumbHeight": 618,
+      "cover": "https://docs.proformus.com/find-indys-donut/cover.jpg",
+      "pdf": "https://docs.proformus.com/find-indys-donut/find-indys-donut.pdf"
+    },
+    {
       "slug": "thinking-big",
       "title": "Thinking Big by Thinking Small",
       "deck": "A granular “what-if” approach to rethink megaprojects in Chicago (...and elsewhere).",

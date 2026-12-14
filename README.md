@@ -27,6 +27,7 @@ parking-study/
 | `housing-study/` | Indy Metro Housing Study | October 2026 |
 | `transit-greenway-land-use/` | Indy Transit & Greenway Land Use Brief | October 2026 |
 | `thinking-big/` | Thinking Big by Thinking Small | 2025 |
+| `find-indys-donut/` | Find Indy's Donut (an article page with its maps, not a page-image reader) | December 2026 |
 
 ## Adding a document
 
